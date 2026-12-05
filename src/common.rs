@@ -1233,7 +1233,7 @@ pub async fn do_check_software_update() -> hbb_common::ResultType<()> {
 
 #[inline]
 pub fn get_app_name() -> String {
-    "Kora Remote Connect".to_owned()
+    "KoraRemoteConnect".to_owned()
 }
 
 #[inline]
